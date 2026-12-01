@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment (rebuild with `uv sync`)
+.venv/
+
+# Planning / design docs — local only, not part of the project
+PLAN_*.md
+map.html
+
+# Claude Code
+CLAUDE.md
