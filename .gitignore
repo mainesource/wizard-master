@@ -8,6 +8,7 @@ __pycache__/
 # Planning / design docs — local only, not part of the project
 PLAN_*.md
 map.html
+NOTES.md
 
 # Claude Code
 CLAUDE.md
